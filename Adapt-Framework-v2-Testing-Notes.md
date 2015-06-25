@@ -30,5 +30,25 @@ Additionally, if you have been making configuration changes to the test package,
 ## Reporting an issue
 We will be using [JIRA](https://adaptlearning.atlassian.net/) to log and manage all issues. You don’t need to have a JIRA account to be able to log issues.
 
+In JIRA, click the 'Create' button at the top of the page (or press the 'c' key) - or use [this direct link](https://adaptlearning.atlassian.net/secure/CreateIssue!default.jspa).
+
+In the **Project** field, select _Adapt Framework_.
+
+In the **Issue type** field, select _Bug_.
+
+In the **Summary** field, enter a succinct but informative summary (see the above section What to report)
+
+In the **Priority** field, choose an appropriate priority level. If you are not sure, please use _Normal_.
+
+In the **Component/s** field, select _Framework_.
+
+In the **Affects Version/s** field, select _2.0.0_
+
+In the **Environment** field, please enter details about your browser and operating system - for example "IE9 on Windows 7" or "Safari on iPad Mini, iOS 8.3"
+
+In the **Description** field, please enter a description of the issue along with steps to recreate it (see the above section What to report)
+
+You can ignore the remaining fields.
+
 ## Fixing bugs
 Do you know how to fix the issue? If so, :thumbsup:! Please feel free to fork the relevant repository, create a branch (based on the develop branch!), make your changes and issue a pull request. If you give your branch the same name as the ticket you created (e.g. ABU-123) then JIRA *should* automatically detect your branch and pull request and add them to the ticket automatically. One of the team will then review your change and either suggest further changes or, if all is well, merge your change into the code.
