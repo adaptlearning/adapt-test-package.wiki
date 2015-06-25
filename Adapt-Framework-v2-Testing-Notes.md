@@ -3,7 +3,7 @@ We’ve prepared a couple of packages for you to use in your testing.
 
 The easiest one to get hold of is the one that’s installed as a course on our Adapt Community site, you can find the link to it on the Adapt Framework Pre-release Testing page.
 
-You can also download a copy from this Github repository, using the ‘Download ZIP’ button on the main page. Or you can [https://github.com/adaptlearning/adapt-test-package.git](check it out using Git), which is what you should do if you want to be able to test anything but the default configuration we’ve set up.
+You can also download a copy from this Github repository, using the ‘Download ZIP’ button on the main page. Or you can [check it out using Git](https://github.com/adaptlearning/adapt-test-package.git), which is what you should do if you want to be able to test anything but the default configuration we’ve set up.
 
 There are two builds in the version in Github. The version in the ‘rtl’ folder (coming soon) is for any testing of right-to-left languages such as Hebrew or Arabic; the version in the ‘standard’ folder is the same one you’ll find on the Adapt Framework Pre-release Testing page, only it includes the source as well to allow you to modify it as much as you need. This is the one most of you will want to use.
 
@@ -14,7 +14,7 @@ If you think you’ve found a bug, there are a few things to consider before log
 
 **Has the issue been reported before?** We have already built up a sizeable back-log of issues, so the issue may have been reported by someone already. If this is the case, any extra information you have garnered from your own tests could be invaluable in fixing it, so please add any useful additional info to the existing ticket, should you find one.
 
-**Is it covered?** By this we mean: is your set-up covered by the [https://community.adaptlearning.org/pluginfile.php/24/mod_forum/attachment/3397/Adapt_Framework_v2.0.0_standards_definitions_draft.pdf](tech spec)? In an ideal world, we’d commit to supporting Adapt on all browsers and operating systems. Unfortunately this isn’t feasible with the resources we have, so we have to prioritise those names on the tech spec.
+**Is it covered?** By this we mean: is your set-up covered by the [tech spec](https://community.adaptlearning.org/pluginfile.php/24/mod_forum/attachment/3397/Adapt_Framework_v2.0.0_standards_definitions_draft.pdf)? In an ideal world, we’d commit to supporting Adapt on all browsers and operating systems. Unfortunately this isn’t feasible with the resources we have, so we have to prioritise those names on the tech spec.
 
 ## What to report
 If your bug passes the above tests, the next step is to create an issue.
@@ -23,12 +23,12 @@ Try to give your issue a succinct name. Something short, but which still give th
 
 The main body of the issue needs to contain as much detail as possible about the bug you can provide. This should focus on the following:
 
-A **description** of the bug, **steps** on how to replicate it and your **set up** (i.e. browser and operating system). Feel free to include any other information which you think may be useful, screenshots in particular can often give more useful information than words alone!
+A **description** of the bug, **steps** on how to replicate it and your **set up** (i.e. browser and operating system - [aboutmybrowser](http://aboutmybrowser.com) can be useful here). Feel free to include any other information which you think may be useful, screenshots in particular can often give more useful information than words alone!
 
 Additionally, if you have been making configuration changes to the test package, please describe what configuration is necessary in order to replicate the bug. Please include the snapshots of the relevant .json or .less where necessary (or entire .json/.less files, if that makes more sense).
 
 ## Reporting an issue
-We will be using [https://adaptlearning.atlassian.net/](JIRA) to log and manage all issues. You don’t need to have a JIRA account to be able to log issues.
+We will be using [JIRA](https://adaptlearning.atlassian.net/) to log and manage all issues. You don’t need to have a JIRA account to be able to log issues.
 
 ## Fixing bugs
-Do you know how to fix the issue? If so, :thumbsup:! Please feel free to fork the relevant repository, create a branch (based on the develop branch!), make your changes and issue a pull request. If you give your branch the same name as the ticket you created (e.g. ABU-123) then Jira *should* automatically detect your branch and pull request and add them to the ticket automatically. One of the team will then review your change and either suggest further changes or, if all is well, merge your change into the code.
+Do you know how to fix the issue? If so, :thumbsup:! Please feel free to fork the relevant repository, create a branch (based on the develop branch!), make your changes and issue a pull request. If you give your branch the same name as the ticket you created (e.g. ABU-123) then JIRA *should* automatically detect your branch and pull request and add them to the ticket automatically. One of the team will then review your change and either suggest further changes or, if all is well, merge your change into the code.
