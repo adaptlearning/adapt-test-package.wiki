@@ -23,7 +23,11 @@ Try to give your issue a succinct name. Something short, but which still give th
 
 The main body of the issue needs to contain as much detail as possible about the bug you can provide. This should focus on the following:
 
-A **description** of the bug, **steps** on how to replicate it and your **set up** (i.e. browser and operating system - [aboutmybrowser](http://aboutmybrowser.com) can be useful here). Feel free to include any other information which you think may be useful, screenshots in particular can often give more useful information than words alone!
+A **description** of the bug, **steps** on how to replicate it and your **set up** (i.e. browser and operating system - [aboutmybrowser](http://aboutmybrowser.com) can be useful here). Feel free to include any other information which you think may be useful, screenshots in particular can often give more useful information than words alone! 
+
+Please favour descriptive phrases like "When I click the submit button, nothing happens" over phrases like "The submit button doesn't work".
+
+Make a note of any JavaScript errors you see. You may need to press F12 to reveal your browser's developer tools. If you are testing using a device you may need to connect it to your PC or Mac in order to get access to the console.
 
 Additionally, if you have been making configuration changes to the test package, please describe what configuration is necessary in order to replicate the bug. Please include the snapshots of the relevant .json or .less where necessary (or entire .json/.less files, if that makes more sense).
 
@@ -36,7 +40,7 @@ In the **Project** field, select _Adapt Framework_.
 
 In the **Issue type** field, select _Bug_.
 
-In the **Summary** field, enter a succinct but informative summary (see the above section What to report)
+In the **Summary** field, enter a succinct but informative summary (see the above section _What to report_). If your issue relates to a specific plugin, please prefix the summary with the name of that plugin, for example: "contrib-mcq: feedback not shown".
 
 In the **Priority** field, choose an appropriate priority level. If you are not sure, please use _Normal_.
 
@@ -46,7 +50,7 @@ In the **Affects Version/s** field, select _2.0.0_
 
 In the **Environment** field, please enter details about your browser and operating system - for example "IE9 on Windows 7" or "Safari on iPad Mini, iOS 8.3"
 
-In the **Description** field, please enter a description of the issue along with steps to recreate it (see the above section What to report)
+In the **Description** field, please enter a description of the issue along with steps to recreate it (see the above section _What to report_)
 
 You can ignore the remaining fields.
 
