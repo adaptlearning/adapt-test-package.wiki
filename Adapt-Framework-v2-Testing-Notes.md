@@ -3,7 +3,7 @@ We’ve prepared a couple of packages for you to use in your testing.
 
 The easiest one to get hold of is the one that’s installed as a course on our Adapt Community site, you can find the link to it on the [Adapt Framework Pre-release Testing page](https://community.adaptlearning.org/course/view.php?id=4) and you can test it directly from there.
 
-You can also download a copy from this Github repository, using the ‘Download ZIP’ button on the main page should you want a copy to install on your own LMS or web server. 
+Should you want a copy to install on your own LMS or web server, you can download it from this Github repository, using the ‘Download ZIP’ button on the main page. You will need to extract the version you want to use (see below).
 
 Finally, you can [check it out using Git](https://github.com/adaptlearning/adapt-test-package.git) - which is what you should do if you want to be able to test anything but the default configuration we’ve set up.
 
