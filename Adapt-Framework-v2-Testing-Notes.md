@@ -3,9 +3,7 @@ We’ve prepared a couple of packages for you to use in your testing.
 
 The easiest one to get hold of is the one that’s installed as a course on our Adapt Community site, you can find the link to it on the [Adapt Framework Pre-release Testing page](https://community.adaptlearning.org/course/view.php?id=4) and you can test it directly from there.
 
-Should you want a copy to install on your own LMS or web server, you can download it from this Github repository, using the ‘Download ZIP’ button on the main page. You will need to extract the version you want to use (see below).
-
-Finally, you can [check it out using Git](https://github.com/adaptlearning/adapt-test-package.git) - which is what you should do if you want to be able to test anything but the default configuration we’ve set up.
+Should you want a copy to modify and/or install on your own LMS or web server, you can download it from this Github repository, using the ‘Download ZIP’ button on the main page or [check it out using Git](https://github.com/adaptlearning/adapt-test-package.git). You will need to extract the version you want to use (see below). We have included the source files so you can experiment with it and try out different configurations, modify the theme - everything you'd normally do when creating a course using the Adapt framework.
 
 There are two builds in the version in Github. The version in the ‘rtl’ folder (coming soon) is for any testing of right-to-left languages such as Hebrew or Arabic; the version in the ‘standard’ folder is the same one you’ll find on the [Adapt Framework Pre-release Testing page](https://community.adaptlearning.org/course/view.php?id=4), only it includes the source as well to allow you to modify it as much as you need. This is the one most of you will want to use.
 
@@ -25,13 +23,11 @@ Try to give your issue a succinct name. Something short, but which still give th
 
 The main body of the issue needs to contain as much detail as possible about the bug you can provide. This should focus on the following:
 
-A **description** of the bug, **steps** on how to replicate it and your **set up** (i.e. browser and operating system - [aboutmybrowser](http://aboutmybrowser.com) can be useful here). Feel free to include any other information which you think may be useful, screenshots in particular can often give more useful information than words alone! 
+A **description** of the bug, **steps** on how to replicate it and your **set up** (i.e. browser and operating system - [aboutmybrowser](http://aboutmybrowser.com) can be useful here). Feel free to include any other information which you think may be useful, screenshots in particular can often give more useful information than words alone!
 
-Please favour descriptive phrases like "When I click the submit button, nothing happens" over phrases like "The submit button doesn't work".
+Make a note of any JavaScript errors you see. You may need to press F12 to reveal your browser's developer tools. If you are testing using a tablet or smartphone you will need to connect it to your PC or Mac in order to get access to the developer tools.
 
-Make a note of any JavaScript errors you see. You may need to press F12 to reveal your browser's developer tools. If you are testing using a device you may need to connect it to your PC or Mac in order to get access to the console.
-
-Additionally, if you have been making configuration changes to the test package, please describe what configuration is necessary in order to replicate the bug. Please include the snapshots of the relevant .json or .less where necessary (or entire .json/.less files, if that makes more sense).
+Additionally, if you have been making configuration changes to the test package, please describe what configuration changes are necessary in order to replicate the bug. Please include the snapshots of the relevant .json or .less where necessary (or entire .json/.less files, if that makes more sense).
 
 ## Reporting an issue
 We will be using [JIRA](https://adaptlearning.atlassian.net/) to log and manage all issues. You don’t need to have a JIRA account to be able to log issues.
