@@ -30,5 +30,5 @@ Additionally, if you have been making configuration changes to the test package,
 ## Reporting an issue
 We will be using [https://adaptlearning.atlassian.net/](JIRA) to log and manage all issues. You don’t need to have a JIRA account to be able to log issues.
 
-Fixing bugs## 
-Do you know how to fix the issue? If so, fantastic! Please feel free to fork the relevant repository, create a branch, make your changes and issue a pull request. If you give your branch the same name as the ticket you created (e.g. ABU-123) then Jira *should* pick up your pull request and add it to the ticket automatically. One of the team will then review your change and either suggest further changes or, if all is well, merge your change into the code.
+## Fixing bugs
+Do you know how to fix the issue? If so, :thumbsup:! Please feel free to fork the relevant repository, create a branch (based on the develop branch!), make your changes and issue a pull request. If you give your branch the same name as the ticket you created (e.g. ABU-123) then Jira *should* automatically detect your branch and pull request and add them to the ticket automatically. One of the team will then review your change and either suggest further changes or, if all is well, merge your change into the code.
