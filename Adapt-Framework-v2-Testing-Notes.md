@@ -1,9 +1,11 @@
 ## The test packages
 We’ve prepared a couple of packages for you to use in your testing.
 
-The easiest one to get hold of is the one that’s installed as a course on our Adapt Community site, you can find the link to it on the [Adapt Framework Pre-release Testing page](https://community.adaptlearning.org/course/view.php?id=4).
+The easiest one to get hold of is the one that’s installed as a course on our Adapt Community site, you can find the link to it on the [Adapt Framework Pre-release Testing page](https://community.adaptlearning.org/course/view.php?id=4) and you can test it directly from there.
 
-You can also download a copy from this Github repository, using the ‘Download ZIP’ button on the main page. Or you can [check it out using Git](https://github.com/adaptlearning/adapt-test-package.git), which is what you should do if you want to be able to test anything but the default configuration we’ve set up.
+You can also download a copy from this Github repository, using the ‘Download ZIP’ button on the main page should you want a copy to install on your own LMS or web server. 
+
+Finally, you can [check it out using Git](https://github.com/adaptlearning/adapt-test-package.git) - which is what you should do if you want to be able to test anything but the default configuration we’ve set up.
 
 There are two builds in the version in Github. The version in the ‘rtl’ folder (coming soon) is for any testing of right-to-left languages such as Hebrew or Arabic; the version in the ‘standard’ folder is the same one you’ll find on the [Adapt Framework Pre-release Testing page](https://community.adaptlearning.org/course/view.php?id=4), only it includes the source as well to allow you to modify it as much as you need. This is the one most of you will want to use.
 
