@@ -38,7 +38,7 @@ Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe)
 
 ##<a name="3"></a>3. Install Module Dependencies.  
 
-With the extracted folder as your current working directory, run the following command.     
+The extracted folder contains two versions of the test-package: 'rtl' and 'standard'. Navigate into one as your current working directory and run the following command.     
 `npm install`  
 
 This will install all of the package dependencies of the test framework. Be patient. If any error occurs, read the output. Determine if a dependency failed to install properly, if you forgot to install one of the prerequisites, or if you require elevated permissions. If you need assistance troubleshooting, consult the Adapt community's [Technical Discussion Forum](https://community.adaptlearning.org/mod/forum/view.php?id=4). If this command completes successfully, run the following command.  
